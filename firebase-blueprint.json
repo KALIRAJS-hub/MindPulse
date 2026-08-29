@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "JournalEntry": {
+      "path": "/users/{userId}/journals/{journalId}",
+      "fields": {
+        "id": "string",
+        "userId": "string",
+        "title": "string",
+        "content": "string",
+        "createdAt": "string",
+        "updatedAt": "string",
+        "sentiment": "string",
+        "tags": "array",
+        "chatTurns": "array",
+        "embedding": "array",
+        "audioNoteUrl": "string",
+        "growthHighlights": "array",
+        "moodScore": "number"
+      }
+    },
+    "UserProfile": {
+      "path": "/users/{userId}",
+      "fields": {
+        "uid": "string",
+        "displayName": "string",
+        "email": "string",
+        "photoURL": "string",
+        "lastActive": "string",
+        "streakDays": "number",
+        "preferredTone": "string"
+      }
+    }
+  }
+}

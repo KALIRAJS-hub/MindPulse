@@ -1,0 +1,10 @@
+{
+  "name": "MindPulse AI Journal",
+  "description": "Privacy-first AI journaling and personal growth companion with Gemini reflection, automated sentiment tagging, audio transcription, and secure Firestore persistence.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
